@@ -8,6 +8,8 @@ Choose **View sample report** on the hosted analyzer to explore a report based o
 
 The web edition reads Analyzer CSVs on your device. To open a game save (`.sv`) online, confirm the prompt to send that file to the dedicated save reader. The service processes the save in memory, returns the analysis to your browser and discards the file. For fully local save analysis, download the Windows edition.
 
+The hosted web analyzer is **v1.9.4**, with game-save support through **DLC18**. Existing CSV reports remain readable, including the v1.9.3 sample. The Windows download remains v1.9.3.
+
 The hosted web analyzer and Windows v1.9.3 can both verify validation stamps from either edition. The web analyzer computes the CSV’s SHA-256 digest locally and sends the digest, encrypted stamp, row count, and report format to its validation service. The CSV itself stays on your device. An unsigned report or an unavailable service leaves the report unverified. Readable reports with altered contents open with an integrity warning.
 
 **Download CSV** exports the current save’s analyzed chart records, including rows hidden by filters. Reports from the hosted save reader include a validation stamp. Windows displays the signed generation time separately from the browser’s local file modification time. Downloading an imported CSV returns the original file.
